@@ -1,5 +1,9 @@
 {
   "image": "mcr.microsoft.com/devcontainers/universal:2",
   "postCreateCommand": "sudo apt update && sudo apt install nginx mysql-server php-fpm php-mysql php-common php-cli php-json php-opcache php-readline php-mbstring php-gd php-dom php-zip php-curl php-pdo php-zip php-xml php-bcmath php-opcache php-readline php-xmlrpc php-soap php-intl php-bz2 php-imagick php-imap php-snmp php-gmp php-ldap php-pear -y",
+  
+  "postAttachCommand": {
+    "server": "service nginx restart"
+    },
   "features": {}
 }
